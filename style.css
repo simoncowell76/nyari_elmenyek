@@ -1,0 +1,23 @@
+.img {
+    width: 200px;
+    height: auto;
+}
+body {
+    background-color: lightblue;
+}
+h1 {
+    color: navy;
+    margin-left: 20px;
+}
+p {
+    font-family: verdana;
+    font-size: 20px;
+}
+
+p {
+    font-family: verdana;
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
